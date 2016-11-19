@@ -5,12 +5,19 @@
 b8r includes a simple require implementation (but it should work like whatever your favorite commonjs-style require does, so feel free to use that). The simplest non-trivial page that uses b8r would look something like this (omitting web page boilerplate):
 
 ```
-<input data-bind="value=example.greeting">                    // bind the value of the input
-<p data-bind="text=example.greeting"></p>                     // bind the text of the paragraph
+// bind the value of the input
+<input data-bind="value=example.greeting">
+
+// bind the text of the paragraph
+<p data-bind="text=example.greeting"></p>
+
 <script src="b8r/require.js"></script>
 <script>
   const b8r = require('b8r/b8r');
-  b8r.register('example', {greeting: 'hello world'});         // register an object as 'example'
+
+// register an object as 'example'
+  b8r.register('example', {greeting: 'hello world'});
+
 </script>
 ```
 
@@ -23,13 +30,19 @@ If you look in the DOM of the page the preceding example creates, you'll discove
 ```
 <input data-bind="value=example.greeting">
 <p data-bind="text=example.greeting"></p>
-<button data-event="click:example.reset">I said hello</button>          // bind to a method in the named object
+
+// bind to a method in the named object
+<button data-event="click:example.reset">I said hello</button>
+
 <script src="b8r/require.js"></script>
 <script>
   const b8r = require('b8r/b8r');
   b8r.register('example', {
     greeting: 'hello world',
-    reset: () => b8r.setByPath('example', 'greeting', 'hello world');   // add an event to the named object
+
+// add an event to the named object
+    reset: () => b8r.setByPath('example', 'greeting', 'hello world');
+
   });
 </script>
 ```
