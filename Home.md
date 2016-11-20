@@ -13,3 +13,8 @@ b8r provides the following functionality:
 * a simple, versatile mechanism for implementing models and controllers
 * reusable components that work like small web pages but live in a private execution context
 * late binding, lazy binding, out-of-order binding
+
+b8r is:
+
+* **Really just Javascript**. Other frameworks say they're "just javascript" and then require you to use a templating language and a transpiler. Not b8r.
+* **Really just HTML**. b8r does not suck the DOM out of the page and parse it every time a variable changes. b8r does not create a virtual database of DOM state which it needs to sync-to-and-fro.
