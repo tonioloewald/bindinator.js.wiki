@@ -2,20 +2,30 @@
 
 b8r includes a simple require implementation (but it should work like whatever your favorite commonjs-style require does, so feel free to use that). The simplest non-trivial page that uses b8r would look something like this (omitting web page boilerplate):
 
+**Bind** the **value** of the input:
+
 ```
-// bind the value of the input
 <input data-bind="value=example.greeting">
+```
 
-// bind the text of the paragraph
+**Bind** the **text** of the paragraph:
+
+```
 <p data-bind="text=example.greeting"></p>
+```
 
+We need **require**:
+
+```
 <script src="b8r/require.js"></script>
 <script>
   const b8r = require('b8r/b8r');
+```
 
-// register an object as 'example'
+**Register** an object as 'example':
+
+```
   b8r.register('example', {greeting: 'hello world'});
-
 </script>
 ```
 
