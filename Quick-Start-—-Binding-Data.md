@@ -1,5 +1,3 @@
-# Quick Start — Binding Data
-
 b8r includes a simple require implementation (but it should work like whatever your favorite commonjs-style require does, so feel free to use that). The simplest non-trivial page that uses b8r would look something like this (omitting web page boilerplate):
 
 **Bind** the **value** of the input:
