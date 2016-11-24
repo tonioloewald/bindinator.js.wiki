@@ -1,4 +1,4 @@
-# Welcome to the bindinator.js wiki!
+
 
 ## Core Concepts
 
