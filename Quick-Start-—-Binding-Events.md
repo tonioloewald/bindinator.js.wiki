@@ -1,5 +1,3 @@
-# Quick State -- Binding Events
-
 If you look in the DOM of the page the preceding example creates, you'll discover self-documenting event bindings in the DOM. _Data-binding is just a kind of event binding_.
 
 ```
