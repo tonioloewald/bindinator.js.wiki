@@ -1,4 +1,4 @@
-To use bindinator in your project, either use the dist version (which currently makes b8r a global) or use the version in source and do something like:
+To use bindinator in your project, either use the dist version (which currently makes b8r a global) or use the version in `./source` and do something like:
 
     const b8r = require('./path/to/b8r.js');
 
