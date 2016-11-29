@@ -2,7 +2,7 @@ To use bindinator in your project, either use the dist version (which currently 
 
     const b8r = require('./path/to/b8r.js');
 
-First you might like to try binding some data to the DOM. Something like this (I'm omitting web page boilerplate for brevity:
+First you might like to try binding some data to the DOM. Something like this:
 
     <input data-bind="value=app.message">
     <script>
