@@ -60,7 +60,7 @@ OK that was a bunch of new stuff: we've put multiple bindings on a single elemen
 
 So, without further ado, let's do a todo list. To make it interesting, it has some neat added functionality such as sorting its items into priority order (including putting done items at the bottom of the list), and deleting items properly.
 
-<div data-list="app.todolist">
+    <div data-list="app.todolist">
         <input type="checkbox" data-bind="checked=.done" data-event="change:app.prioritySort">
         <input data-bind="value=.text">
         <select data-bind="value=.priority" data-event="change:app.prioritySort">
