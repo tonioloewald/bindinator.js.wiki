@@ -11,7 +11,7 @@ First you might like to try binding some data to the DOM. Something like this:
 
 (In each case, I'm going to omit the script tag or require statement that brings in b8r.) So far, meh, right? OK let's make it a *little* more interesting:
 
-    <input data-bind="value=app.message">
+    <input **data-bind="value=app.message"**>
     <p data-bind="text=app.message"></p>
     <script>
         b8r.register('app', {message: 'hello world'});
