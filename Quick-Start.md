@@ -6,16 +6,14 @@ First you might like to try binding some data to the DOM. Something like this:
 
     <input data-bind="value=app.message">
     <script>
-        const b8r = require('./path/to/b8r.js');
         b8r.register('app', {message: 'hello world'});
     </script>
 
-So far, meh, right? OK let's make it a *little* more interesting:
+(In each case, I'm going to omit the script tag or require statement that brings in b8r.) So far, meh, right? OK let's make it a *little* more interesting:
 
     <input data-bind="value=app.message">
     <p data-bind="text=app.message"></p>
     <script>
-        const b8r = require('./path/to/b8r.js');
         b8r.register('app', {message: 'hello world'});
     </script>
 
@@ -26,7 +24,6 @@ Let's try something a little more visually interesting:
     <input type="color" data-bind="value=app.color">
     <p data-bind="style(color)=app.color">Hello there!</p>
     <script>
-        const b8r = require('./path/to/b8r.js');
         b8r.register('app', {color: '#00ff00'});
     </script>
 
@@ -39,8 +36,6 @@ OK that's been slow and boring. Let's try handling events and arrays:
         data-event="keydown(Enter):app.send"
     >
     <script>
-        const b8r = require('./path/to/b8r.js');
-
         function send(){
             const message = Object.assign({}, b8r.getByPath('app', 'composer'));
             b8r.pushByPath('app', 'messages', message);
