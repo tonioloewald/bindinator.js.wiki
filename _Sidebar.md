@@ -1,0 +1,1 @@
+Bindinator's documentation system is integrated into its demo page.
