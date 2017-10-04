@@ -1,3 +1,5 @@
+![](//bindinator.com/bindinator-logo.svg)
+
 ## b8r
 
 One of the features of bindinator's codebase is that it provides integrated documentation and "literate programming" support.
