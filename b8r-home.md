@@ -1,4 +1,4 @@
-![](//bindinator.com/bindinator-logo.svg)
+![bindinator logo](https://bindinator.com/bindinator-logo.svg)
 
 ## b8r
 
